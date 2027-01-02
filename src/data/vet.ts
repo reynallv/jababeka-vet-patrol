@@ -77,10 +77,10 @@ export const PET_MODES: PetMode[] = [
     badge: "Vet Supervised",
     image: "/images/pet-grooming.jpg",
     imageAlt: "Perawatan salon hewan dan mandi lembut di Jababeka Vet Patrol Express",
-    heroEyebrow: "01 — SALON HEWAN DI BAWAH PENGAWASAN DOKTER",
+    heroEyebrow: "01 · SALON HEWAN DI BAWAH PENGAWASAN DOKTER",
     heroHeadline: "Anabul bersih, wangi, dan tetap tenang.",
     heroLead:
-      "Layanan pet grooming sabar dan higienis di Ruko Monaco Jababeka — lengkap dengan pengecekan kondisi kulit, mandi anti-jamur/kutu, potong kuku, serta pengeringan nyaman.",
+      "Layanan pet grooming sabar dan higienis di Ruko Monaco Jababeka, lengkap dengan pengecekan kondisi kulit, mandi anti-jamur/kutu, potong kuku, serta pengeringan nyaman.",
     chapter2Title: "SPESIFIKASI GROOMING",
     specsLeft: [
       { label: "PENGAWASAN", value: "VET CHECK", sub: "Cek kulit, telinga & bulu sebelum mandi" },
@@ -90,12 +90,12 @@ export const PET_MODES: PetMode[] = [
       { label: "DURASI", value: "60–90 MNT", sub: "Sabar tanpa membuat anabul stres" },
       { label: "RATING", value: "5.0 ★", sub: "Dipercaya pet parents Jababeka" },
     ],
-    chapter3Eyebrow: "03 — STRESS-FREE GROOMING",
+    chapter3Eyebrow: "03 · STRESS-FREE GROOMING",
     chapter3Headline: "Ditangani groomer sabar dengan standar klinik.",
     chapter3Body:
       "Setiap peralatan disterilkan setelah pemakaian dan tersedia pilihan mandi sehat rutin, mandi obat jamur/scabies, hingga cukur rapi sesuai jenis bulu anabul.",
     chapter3Pills: ["Cek Telinga & Kuku", "Mandi Jamur & Kutu", "Blow Dry Lembut", "Alat Steril Klinik"],
-    chapter4Eyebrow: "04 — AREA PERAWATAN GROOMING",
+    chapter4Eyebrow: "04 · AREA PERAWATAN GROOMING",
     chapter4Headline: "Detail menyeluruh dari telinga hingga telapak kaki.",
     chapter4Sub: "Klik titik detail untuk melihat tahapan grooming di Jababeka Vet Patrol Express.",
     hotspots: [
@@ -143,7 +143,7 @@ export const PET_MODES: PetMode[] = [
     badge: "08:00 – 21:00",
     image: "/images/pet-clinic.jpg",
     imageAlt: "Pemeriksaan kesehatan anabul bersama dokter hewan berpengalaman",
-    heroEyebrow: "02 — VETERINARY CARE & CONSULTATION",
+    heroEyebrow: "02 · VETERINARY CARE & CONSULTATION",
     heroHeadline: "Pemeriksaan teliti. Penanganan cepat.",
     heroLead:
       "Konsultasi dokter hewan berpengalaman untuk cek kesehatan rutin, penanganan masalah kulit/scabies, pencernaan, flu kucing, hingga tindakan medis ringan setiap hari hingga 21:00 WIB.",
@@ -156,12 +156,12 @@ export const PET_MODES: PetMode[] = [
       { label: "TIM MEDIS", value: "DOKTER HEWAN", sub: "Teliti, komunikatif & ramah anabul" },
       { label: "AKSES", value: "RUKO MONACO", sub: "Jl. Sport City No. 23, Jababeka" },
     ],
-    chapter3Eyebrow: "03 — COMPASSIONATE CARE",
+    chapter3Eyebrow: "03 · COMPASSIONATE CARE",
     chapter3Headline: "Penjelasan medis jelas agar pet parents tenang.",
     chapter3Body:
       "Dokter menjelaskan kondisi anabul secara transparan beserta rencana pengobatan dan perawatan lanjutan di rumah, dengan jam buka panjang yang ramah pekerja Jababeka.",
     chapter3Pills: ["Cek Fisik Lengkap", "Terapi Kulit & Scabies", "Pengobatan Flu & Pencernaan", "Buka Sampai 21:00"],
-    chapter4Eyebrow: "04 — PEMERIKSAAN KLINIS",
+    chapter4Eyebrow: "04 · PEMERIKSAAN KLINIS",
     chapter4Headline: "Evaluasi menyeluruh dari suhu hingga kondisi kulit.",
     chapter4Sub: "Klik titik detail untuk melihat standar pemeriksaan dokter hewan.",
     hotspots: [
@@ -209,7 +209,7 @@ export const PET_MODES: PetMode[] = [
     badge: "Preventive Care",
     image: "/images/pet-vaccine.jpg",
     imageAlt: "Program vaksinasi lengkap dan steril aman untuk kucing dan anjing",
-    heroEyebrow: "03 — LONG-TERM PET PROTECTION",
+    heroEyebrow: "03 · LONG-TERM PET PROTECTION",
     heroHeadline: "Cegah penyakit. Jaga usia panjang anabul.",
     heroLead:
       "Layanan vaksinasi berkala dengan buku vaksin resmi, pemberian obat cacing, hingga program sterilisasi aman dengan pemantauan medis sebelum dan sesudah tindakan.",
@@ -222,12 +222,12 @@ export const PET_MODES: PetMode[] = [
       { label: "KONTROL", value: "MONITORED", sub: "Pemantauan pemulihan oleh dokter" },
       { label: "PENGINGAT", value: "TERJADWAL", sub: "Panduan jadwal booster berikutnya" },
     ],
-    chapter3Eyebrow: "03 — PREVENTIVE HEALTH",
+    chapter3Eyebrow: "03 · PREVENTIVE HEALTH",
     chapter3Headline: "Perlindungan sejak dini jauh lebih tenang.",
     chapter3Body:
       "Sebelum vaksin atau steril dilakukan, dokter selalu memastikan suhu tubuh, berat badan, dan kebugaran anabul benar-benar layak demi keamanan maksimal.",
     chapter3Pills: ["Vaksin Kucing & Anjing", "Buku Vaksin Resmi", "Steril Jantan & Betina", "Obat Cacing & Tetes Kutu"],
-    chapter4Eyebrow: "04 — PROTOKOL KEAMANAN",
+    chapter4Eyebrow: "04 · PROTOKOL KEAMANAN",
     chapter4Headline: "Langkah terukur sebelum dan sesudah tindakan.",
     chapter4Sub: "Klik titik detail untuk melihat protokol vaksinasi & steril.",
     hotspots: [
@@ -275,7 +275,7 @@ export const PET_MODES: PetMode[] = [
     badge: "Daily Update",
     image: "/images/pet-hotel.jpg",
     imageAlt: "Fasilitas pet hotel bersih dan terpantau dokter hewan di Jababeka",
-    heroEyebrow: "04 — SAFE BOARDING & PET SHOP",
+    heroEyebrow: "04 · SAFE BOARDING & PET SHOP",
     heroHeadline: "Bepergian tenang. Anabul terpantau dokter.",
     heroLead:
       "Penitipan hewan bersih, ber-AC nyaman, jadwal makan teratur, serta keunggulan utama: terpantau langsung oleh tim klinik dokter hewan di Ruko Monaco Jababeka.",
@@ -288,12 +288,12 @@ export const PET_MODES: PetMode[] = [
       { label: "LAPORAN", value: "WA UPDATE", sub: "Foto/video aktivitas & nafsu makan" },
       { label: "PETSHOP", value: "LENGKAP", sub: "Pakan, pasir, vitamin & aksesori" },
     ],
-    chapter3Eyebrow: "03 — HOME AWAY FROM HOME",
+    chapter3Eyebrow: "03 · HOME AWAY FROM HOME",
     chapter3Headline: "Nyaman saat Anda dinas luar kota atau liburan.",
     chapter3Body:
       "Tersedia juga area petshop untuk kebutuhan pakan harian, vitamin, dan pasir sehingga Anda bisa sekaligus melengkapi kebutuhan anabul saat penjemputan.",
     chapter3Pills: ["Kandang Bersih & Nyaman", "Pantauan Dokter", "Update Foto/Video", "Tersedia Petshop"],
-    chapter4Eyebrow: "04 — STANDAR PET HOTEL",
+    chapter4Eyebrow: "04 · STANDAR PET HOTEL",
     chapter4Headline: "Kebersihan, pakan, dan pantauan harian terjaga.",
     chapter4Sub: "Klik titik detail untuk melihat fasilitas penitipan anabul.",
     hotspots: [

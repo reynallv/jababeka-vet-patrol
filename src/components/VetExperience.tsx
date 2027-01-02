@@ -168,7 +168,7 @@ export function VetExperience() {
   };
 
   const waUrl = useMemo(() => {
-    const text = `Halo Jababeka Vet Patrol Express, saya ingin reservasi ${mode.name} — ${mode.variants[selectedVariant]?.label} untuk anabul (${selectedPetObj.label}).`;
+    const text = `Halo Jababeka Vet Patrol Express, saya ingin reservasi ${mode.name}, ${mode.variants[selectedVariant]?.label} untuk anabul (${selectedPetObj.label}).`;
     return `${VET_BUSINESS.whatsappHref}?text=${encodeURIComponent(text)}`;
   }, [mode, selectedVariant, selectedPetObj]);
 
@@ -291,7 +291,7 @@ export function VetExperience() {
           {/* CHAPTER 2: SPECS */}
           <div ref={ch2Ref} className="absolute inset-0 z-20 mx-auto flex max-w-[1440px] flex-col justify-between px-5 pt-24 pb-8 sm:px-10 lg:grid lg:grid-cols-12 lg:items-center lg:pt-16 lg:pb-0">
             <div className="text-center lg:hidden">
-              <p className="vp-eyebrow">02 — {mode.chapter2Title}</p>
+              <p className="vp-eyebrow">02 · {mode.chapter2Title}</p>
             </div>
             <div className="grid grid-cols-2 gap-3 rounded-2xl border border-current/10 bg-clinic/95 p-4 backdrop-blur-md lg:hidden">
               {[...mode.specsLeft, ...mode.specsRight].map((sp) => (
@@ -304,7 +304,7 @@ export function VetExperience() {
             </div>
 
             <div className="hidden space-y-10 lg:col-span-4 lg:block lg:pr-6">
-              <p className="vp-eyebrow">02 — {mode.chapter2Title}</p>
+              <p className="vp-eyebrow">02 · {mode.chapter2Title}</p>
               {mode.specsLeft.map((sp) => (
                 <div key={sp.label} className="border-t border-current/10 pt-5">
                   <div className="vp-spec-dt">{sp.label}</div>
@@ -388,7 +388,7 @@ export function VetExperience() {
           {/* CHAPTER 5: PET TYPE SELECTOR & WHATSAPP BOOKING */}
           <div ref={ch5Ref} className="absolute inset-0 z-20 mx-auto flex max-w-[1440px] items-end justify-center px-5 pb-6 sm:px-10 lg:items-center lg:justify-end lg:pt-16 lg:pb-0">
             <div className="w-full max-w-lg rounded-3xl border border-current/15 bg-clinic/95 p-5 shadow-xl backdrop-blur-md sm:p-8">
-              <p className="vp-eyebrow mb-1.5">05 — {lang === "id" ? "RESERVASI ANABUL" : "PET RESERVATION"}</p>
+              <p className="vp-eyebrow mb-1.5">05 · {lang === "id" ? "RESERVASI ANABUL" : "PET RESERVATION"}</p>
               <h2 className="text-xl font-extrabold tracking-[-0.03em] sm:text-3xl">{mode.bookingTitle}</h2>
               <p className="mt-1.5 text-xs leading-relaxed text-sage sm:text-sm">{mode.bookingNote}</p>
 

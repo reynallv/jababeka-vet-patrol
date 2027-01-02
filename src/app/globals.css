@@ -41,7 +41,7 @@ html[data-theme="dark"] .vp-spec-dt { color: #92ada6; }
 
 html { box-sizing: border-box; overflow-x: clip; background-color: #f2f8f6; }
 body { margin: 0; color: #13201c; font-family: var(--font-sans); overflow-x: clip; -webkit-font-smoothing: antialiased; }
-h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.03em; }
+h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.02em; }
 .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 
